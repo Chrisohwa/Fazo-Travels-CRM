@@ -1,0 +1,321 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+
+.hovered_image {
+  display: none;
+}
+
+.parent_nav:hover .child_nav {
+  color: #f3c948;
+  border-color: #f3c948;
+}
+
+.parent_nav:hover .hovered_image {
+  display: flex;
+}
+
+.parent_nav:hover .hovered_text {
+  color: #fff;
+}
+
+.parent_nav:hover .initial_image {
+  display: none;
+}
+
+/* Chrome, Safari, and Opera */
+::-webkit-scrollbar {
+  width: 0;
+  border-radius: 8px;
+  background-color: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: transparent;
+}
+
+/* Firefox */
+/* For Firefox 64+ */
+* {
+  scrollbar-color: transparent transparent;
+  scrollbar-width: thin;
+}
+
+/* For Firefox 63 and below */
+* {
+  scrollbar-color: transparent transparent;
+}
+
+/* Microsoft Edge and IE */
+* {
+  -ms-overflow-style: none;
+  /* Hide the scrollbar in IE and Edge */
+}
+
+*::-webkit-scrollbar {
+  width: 0;
+  border-radius: 0;
+  background-color: transparent;
+  -webkit-border-radius: 0;
+  -moz-border-radius: 0;
+  -ms-border-radius: 0;
+  -o-border-radius: 0;
+}
+
+*::-webkit-scrollbar-thumb {
+  background-color: transparent;
+}
+
+.toast {
+  animation: toast-line 5s ease infinite;
+  background: var(--toast-background);
+  height: 3px;
+  width: 0%;
+}
+
+@keyframes toast-line {
+  0% {
+    width: 0%;
+  }
+
+  50% {
+    width: 100%;
+  }
+
+  100% {
+    width: 0%;
+  }
+}
+
+.rmdp-arrow {
+  color: #83b1ba !important;
+}
+.rmdp-header button:hover {
+  background: #83b1ba !important;
+}
+.rmdp-week-day {
+  color: #83b1ba !important;
+}
+.rmdp-wrapper {
+  width: 100% !important;
+}
+
+.rmdp-calendar {
+  width: 100% !important;
+}
+
+.rmdp-range {
+  background-color: #f1f8fb !important;
+  box-shadow: none !important;
+  color: #090c02 !important;
+}
+
+.rmdp-range:hover {
+  background-color: #f1f8fb !important;
+  color: #090c02 !important;
+}
+
+.rmdp-range-hover {
+  background-color: #f1f8fb !important;
+  color: #090c02 !important;
+}
+
+.rmdp-day:hover {
+  background: transparent !important;
+}
+
+.rmdp-day span {
+  background: transparent;
+}
+
+.rmdp-day span:hover {
+  background: transparent !important;
+  color: #090c02 !important;
+}
+.rmdp-range:hover {
+  background-color: #f1f8fb !important;
+}
+.rmdp-range-hover.start:not(.force),
+.rmdp-range.start:not(.force) {
+  border-top-left-radius: 4px !important;
+  background-color: #83b1ba !important;
+  border-bottom-left-radius: 4px !important;
+}
+
+.rmdp-range-hover.end:not(.force),
+.rmdp-range.end:not(.force) {
+  border-top-right-radius: 4px !important;
+  background-color: #83b1ba !important;
+  border-bottom-right-radius: 4px !important;
+}
+
+.rmdp-today span {
+  background: transparent !important;
+  color: #090c02 !important;
+}
+
+.rmdp-container {
+  width: 100% !important;
+}
+.rmdp-day span {
+  border-radius: 4px !important;
+  font-size: 13px !important;
+}
+.rmdp-day.rmdp-today span {
+  background-color: #d4d6d8 !important;
+}
+
+.regDate .rmdp-input {
+  border: 1px solid #c5c5cf !important;
+  border-radius: 8px !important;
+  width: 100% !important;
+  font-size: 14px !important;
+  color: #000;
+  cursor: pointer;
+  padding: 12px !important;
+  height: 44px !important;
+  -webkit-border-radius: 8px !important;
+  -moz-border-radius: 8px !important;
+  -ms-border-radius: 8px !important;
+  -o-border-radius: 8px !important;
+}
+
+.rmdp-day.rmdp-selected span:not(.highlight) {
+  background-color: #01acf0 !important;
+  color: #fff !important;
+  box-shadow: none !important;
+}
+.rmdp-day span:hover {
+  background-color: #f1f8fb !important;
+  box-shadow: none !important;
+}
+.rmdp-arrow {
+  border-color: #000 !important;
+}
+.rmdp-arrow-container:hover {
+  background-color: #f1f8fb !important;
+}
+.rmdp-week-day {
+  color: #000 !important;
+  font-weight: normal !important;
+}
+.rmdp-header-values {
+  font-weight: 500 !important;
+}
+.rmdp-input {
+  border: 1px solid #d4d6d8 !important;
+  border-right: none !important;
+  border-radius: 4px !important;
+  width: 100% !important;
+  font-size: 14px !important;
+  color: #000;
+  cursor: pointer;
+  padding: 12px !important;
+  height: 44px !important;
+}
+
+.pfp {
+  display: none;
+}
+
+.parent_pfp:hover .pfp {
+  display: flex;
+}
+
+.parent_pfp:hover .pfp_bg {
+  background: rgb(0 0 0 /30%);
+}
+
+.react-datepicker-wrapper {
+  background-color: transparent !important;
+  width: 100% !important;
+}
+
+.react-datepicker__input-container input {
+  width: 100% !important;
+  padding-left: 15px;
+  background: transparent !important;
+  outline: none !important;
+  border: none !important;
+  cursor: pointer !important;
+}
+
+.react-datepicker__current-month {
+  display: none;
+}
+
+.react-datepicker__month-dropdown-container {
+  width: 50% !important;
+}
+
+.react-datepicker__year-dropdown-container {
+  width: 30% !important;
+}
+
+.react-datepicker__month-select,
+.react-datepicker__year-select {
+  width: 100% !important;
+  /* padding-left: 10px; */
+  outline: none !important;
+  border: none !important;
+  background: transparent;
+  font-size: 14px;
+  text-align: center;
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+}
+
+.react-datepicker__navigation-icon::before {
+  border-color: #000 !important;
+  border-width: 1px 1px 0 0 !important;
+  width: 6px !important;
+  height: 6px !important;
+}
+
+.react-datepicker__header {
+  background: #fff !important;
+  border-bottom: none !important;
+}
+
+.react-datepicker-popper {
+  width: 37% !important;
+  background: #fff !important;
+}
+
+.regTime .react-datepicker-popper {
+  width: 0% !important;
+}
+
+.regTime .react-datepicker {
+  border: none !important;
+}
+
+.react-datepicker {
+  width: 100% !important;
+  background: #fff !important;
+}
+.react-datepicker__triangle {
+  display: none !important;
+}
+.regTime .react-datepicker__time-container {
+  width: 100px !important;
+  border: 1px solid #aeaeae !important;
+  margin-top: 10px !important;
+}
+
+.react-datepicker__month-container {
+  width: 100% !important;
+}
+
+.react-datepicker__day-names {
+  margin-top: 10px;
+  width: 100% !important;
+  display: flex;
+  padding: 0 10px;
+  justify-content: space-between;
+}
+
+.react-datepicker__week {
+  display: flex;
+  padding: 0 10px;
+  justify-content: space-between;
+}

@@ -1,0 +1,65 @@
+{
+  "name": "tag-fazo-fe",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "@chakra-ui/react": "^2.8.2",
+    "@emotion/react": "^11.11.4",
+    "@emotion/styled": "^11.11.5",
+    "@testing-library/jest-dom": "^5.14.1",
+    "@testing-library/react": "^13.0.0",
+    "@testing-library/user-event": "^13.2.1",
+    "apexcharts": "^4.7.0",
+    "axios": "^1.7.9",
+    "formik": "^2.4.6",
+    "framer-motion": "^12.4.2",
+    "jwt-decode": "^4.0.0",
+    "react": "^18.3.1",
+    "react-apexcharts": "^1.7.0",
+    "react-datepicker": "^7.1.0",
+    "react-dom": "^18.3.1",
+    "react-drag-drop-files": "^2.4.0",
+    "react-icons": "^5.4.0",
+    "react-multi-date-picker": "^4.5.2",
+    "react-query": "^3.39.3",
+    "react-router-dom": "^6.27.0",
+    "react-scripts": "5.0.1",
+    "react-select": "^5.10.0",
+    "socket.io-client": "^4.8.1",
+    "web-vitals": "^2.1.0",
+    "yup": "^1.6.1"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "@babel/eslint-parser": "^7.26.8",
+    "@babel/plugin-proposal-private-property-in-object": "^7.21.11",
+    "@babel/preset-react": "^7.26.3",
+    "eslint-config-prettier": "^10.0.1",
+    "eslint-config-react": "^1.1.7",
+    "eslint-plugin-prettier": "^5.2.3",
+    "prettier": "^3.5.0"
+  }
+}
